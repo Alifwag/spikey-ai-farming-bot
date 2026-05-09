@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15T00:00:00.000Z",
+  "solutions": {
+    "Y2hhbGxlbmdlX3R5cGU6Y2FwdGNoYQ==": {
+      "answer": "bypass_captcha_standard",
+      "confidence": 0.85,
+      "timestamp": "2024-01-15T00:00:00.000Z"
+    }
+  },
+  "patterns": {
+    "reward_buttons": [
+      {
+        "selector": "button[class*='claim']",
+        "successRate": 0.92,
+        "usageCount": 150
+      },
+      {
+        "selector": "a[class*='reward']",
+        "successRate": 0.88,
+        "usageCount": 120
+      }
+    ],
+    "cooldown_patterns": [
+      {
+        "regex": "(\\d+)\\s*hours?\\s*(\\d+)\\s*minutes?",
+        "successRate": 0.95
+      }
+    ],
+    "challenge_types": {
+      "captcha": {
+        "solveStrategy": "ocr_first",
+        "fallbackStrategy": "vision_ai",
+        "avgSolveTime": 2500
+      },
+      "math": {
+        "solveStrategy": "eval",
+        "confidence": 1.0
+      },
+      "visual": {
+        "solveStrategy": "deepseek_vision",
+        "avgSolveTime": 3500
+      }
+    }
+  },
+  "rewardPatterns": {
+    "daily_bonus": {
+      "resetTime": "00:00 UTC",
+      "cooldownHours": 24,
+      "avgAmount": 0.50
+    },
+    "hourly_reward": {
+      "cooldownMinutes": 60,
+      "avgAmount": 0.10
+    }
+  },
+  "errorPatterns": [
+    {
+      "error": "selector_not_found",
+      "solution": "refresh_selectors",
+      "lastOccurrence": null
+    },
+    {
+      "error": "timeout",
+      "solution": "increase_timeout",
+      "lastOccurrence": null
+    }
+  ]
+}

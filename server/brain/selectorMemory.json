@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15T00:00:00.000Z",
+  "selectors": {
+    "generic": {
+      "reward_buttons": [
+        "button[class*='claim']",
+        "button[class*='reward']",
+        "button[class*='bonus']",
+        "a[class*='claim']",
+        "a[class*='reward']",
+        "[id*='claim']",
+        "[id*='reward']",
+        "[id*='bonus']",
+        "button:has-text('Claim')",
+        "button:has-text('Reward')",
+        "button:has-text('Get')",
+        "button:has-text('Collect')",
+        ".claim-button",
+        ".reward-button",
+        ".bonus-button",
+        "#claim-reward",
+        "#claim-button",
+        "[data-testid='claim']"
+      ],
+      "countdown_timers": [
+        "[class*='countdown']",
+        "[class*='timer']",
+        "[class*='cooldown']",
+        "[data-countdown]",
+        "[data-timer]",
+        "#cooldown-timer",
+        ".countdown-timer",
+        "span:has-text('h')",
+        "span:has-text('m')"
+      ],
+      "submit_buttons": [
+        "button[type='submit']",
+        "input[type='submit']",
+        "button:has-text('Submit')",
+        "button:has-text('Confirm')",
+        "button:has-text('OK')",
+        "button:has-text('Next')",
+        ".submit-button",
+        "#submit",
+        "[class*='submit']"
+      ],
+      "challenge_inputs": [
+        "input[type='text']",
+        "input[type='number']",
+        "textarea",
+        "select",
+        "[class*='challenge']",
+        "[class*='captcha']",
+        ".challenge-container",
+        "#challenge",
+        "[data-testid='challenge']"
+      ],
+      "amount_displays": [
+        "[class*='amount']",
+        "[class*='reward-value']",
+        "[class*='prize']",
+        ".reward-amount",
+        "#reward-amount",
+        "[data-amount]"
+      ],
+      "status_indicators": [
+        "[class*='status']",
+        "[class*='state']",
+        ".status-indicator",
+        "#status"
+      ],
+      "error_messages": [
+        "[class*='error']",
+        "[class*='alert']",
+        "[class*='message']",
+        ".error-message",
+        "#error"
+      ],
+      "captcha_elements": [
+        "iframe[src*='captcha']",
+        "iframe[src*='challenge']",
+        "img[src*='captcha']",
+        "[class*='captcha']",
+        "[class*='recaptcha']",
+        "[class*='hcaptcha']"
+      ]
+    },
+    "website_patterns": {}
+  },
+  "alternativeSelectors": {
+    "reward_buttons": [
+      "[onclick*='claim']",
+      "[onclick*='reward']",
+      "div[class*='button'][class*='claim']",
+      "span[class*='claim']"
+    ],
+    "countdown_timers": [
+      "[data-end-time]",
+      "[data-remaining]",
+      "time",
+      ".time-remaining"
+    ]
+  }
+}

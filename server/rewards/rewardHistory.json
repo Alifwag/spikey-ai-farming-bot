@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15T00:00:00.000Z",
+  "history": [
+    {
+      "rewardId": 1,
+      "accountId": 1,
+      "type": "daily_bonus",
+      "amount": 0.75,
+      "claimedAt": "2024-01-14T12:30:00.000Z",
+      "success": true,
+      "challenge": null,
+      "timeTakenMs": 2500
+    },
+    {
+      "rewardId": 2,
+      "accountId": 1,
+      "type": "hourly_reward",
+      "amount": 0.10,
+      "claimedAt": "2024-01-15T11:30:00.000Z",
+      "success": true,
+      "challenge": "math",
+      "timeTakenMs": 1500
+    },
+    {
+      "rewardId": 3,
+      "accountId": 1,
+      "type": "special_offer",
+      "amount": 0,
+      "claimedAt": "2024-01-15T13:00:00.000Z",
+      "success": false,
+      "challenge": "captcha",
+      "error": "timeout"
+    }
+  ],
+  "statistics": {
+    "totalClaims": 150,
+    "successfulClaims": 135,
+    "failedClaims": 15,
+    "totalEarned": 25.50,
+    "averageSolveTimeMs": 2000,
+    "mostCommonChallenge": "math",
+    "bestPerformingReward": "daily_bonus"
+  },
+  "dailyStats": {
+    "2024-01-15": {
+      "claims": 12,
+      "successes": 10,
+      "failures": 2,
+      "totalEarned": 2.50,
+      "activeCooldowns": 2
+    },
+    "2024-01-14": {
+      "claims": 15,
+      "successes": 14,
+      "failures": 1,
+      "totalEarned": 3.25,
+      "activeCooldowns": 1
+    }
+  }
+}

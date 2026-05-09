@@ -1,0 +1,70 @@
+{
+  "lastUpdated": "2024-01-15T00:00:00.000Z",
+  "patterns": [
+    [
+      "captcha:SGVsbG8gV29ybGQ=",
+      {
+        "pattern": {
+          "type": "captcha",
+          "textHash": "SGVsbG8gV29ybGQ=",
+          "structure": {
+            "hasImages": true,
+            "hasOptions": false,
+            "inputType": "text",
+            "complexity": 3
+          },
+          "features": [
+            "text_length:12",
+            "has_question:false",
+            "type:captcha"
+          ],
+          "timestamp": "2024-01-15T00:00:00.000Z"
+        },
+        "lastResult": "success",
+        "lastUpdate": "2024-01-15T00:00:00.000Z",
+        "totalAttempts": 100,
+        "successCount": 85
+      }
+    ]
+  ],
+  "successPatterns": [
+    [
+      "captcha:SGVsbG8gV29ybGQ=",
+      {
+        "count": 85,
+        "solutions": [
+          {
+            "answer": "bypass_solution",
+            "confidence": 0.95,
+            "timestamp": "2024-01-15T00:00:00.000Z"
+          }
+        ],
+        "confidence": 0.85
+      }
+    ]
+  ],
+  "failurePatterns": [
+    [
+      "captcha:VW5rbm93bg==",
+      {
+        "count": 15,
+        "errors": [
+          {
+            "error": "timeout",
+            "timestamp": "2024-01-15T00:00:00.000Z"
+          }
+        ],
+        "lastError": "timeout",
+        "analysis": {
+          "cause": "timeout",
+          "suggestions": [
+            "Increase timeout duration",
+            "Check network connectivity"
+          ],
+          "retryStrategy": "extended_timeout"
+        }
+      }
+    ]
+  ],
+  "learningRate": 0.1
+}
